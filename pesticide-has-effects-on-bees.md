@@ -16,4 +16,4 @@ concern for systemic insecticides, particularly imidacloprid and thiamethoxam, c
 and ergosterol inhibiting fungicides. More attention should be paid to specific residue mixtures that may result in
 synergistic toxicity to bees.
 
-http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0094482
+Link： http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0094482
