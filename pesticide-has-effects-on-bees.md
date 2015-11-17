@@ -1,4 +1,5 @@
 **Pesticide Residues and Bees – A Risk Assessment**
+
 Bees are essential pollinators of many plants in natural ecosystems and agricultural crops alike. In recent years the decline
 and disappearance of bee species in the wild and the collapse of honey bee colonies have concerned ecologists and
 apiculturalists, who search for causes and solutions to this problem. Whilst biological factors such as viral diseases, mite and
